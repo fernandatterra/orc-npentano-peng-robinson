@@ -24,17 +24,12 @@ eficiência térmica, com a carga térmica total fixa em 5,0 MW?
 
 ## Como executar
 
-```bash
-git clone https://github.com/fernandatterra/orc-npentano-reaquecimento.git
-cd orc-npentano-reaquecimento
-pip install -r requirements.txt
-python orc_npentano_reaquecimento.py
+```
+https://colab.research.google.com/drive/1HZTIVKlC8yjW0I_anV8jF1A8r08LaLXY
 ```
 
 O programa executa os testes de consistência, a varredura de T_reaq (150 a 220 °C), a
-validação e a análise de sensibilidade, e grava gráficos e tabelas em `resultados_orc/`
-(cerca de 10 segundos). Para rodar sem abrir janelas de gráficos, defina `SHOW_PLOTS = False`
-no início do código.
+validação e a análise de sensibilidade, e grava gráficos e tabelas.
 
 ## Modelo
 
